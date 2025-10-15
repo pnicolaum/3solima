@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main className="min-h-screen bg-white text-slate-900">
       {/* HEADER */}
-      <header className="fixed top-0 left-0 w-full bg-white shadow-sm z-50">
+    <header className="relative md:fixed top-0 left-0 w-full bg-white shadow-sm z-50">
         <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between px-6 py-4 gap-4 md:gap-0">
           {/* Logo */}
           <img src="/logo.webp" alt="Logo" className="h-18 w-auto" />
@@ -31,7 +31,7 @@ export default function Home() {
       </header>
 
       {/* HERO */}
-      <section className="relative h-[80vh] flex items-center justify-center text-center mt-40 md:mt-24">
+      <section className="relative h-[80vh] flex items-center justify-center text-center  md:mt-24">
         <img
           src="/forest.webp"
           alt="Forest"
